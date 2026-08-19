@@ -1,8 +1,8 @@
-# Política de Privacidad de CoffeePay
+# Política de Privacidad de TurnPay
 
-**Última actualización:** 16/08/2026
+**Última actualización:** 19/08/2026
 
-Esta Política de Privacidad explica qué datos recoge la aplicación CoffeePay ("la App", "nosotros"), cómo los usamos y qué derechos tienes sobre ellos.
+Esta Política de Privacidad explica qué datos recoge la aplicación TurnPay ("la App", "nosotros"), cómo los usamos y qué derechos tienes sobre ellos.
 
 Responsable del tratamiento: Iker Urkola
 Contacto: ikerurkola@gmail.com
@@ -11,14 +11,14 @@ Si no estás de acuerdo con esta política, por favor no utilices la App.
 
 ## 1. Qué datos recogemos
 
-Al usar CoffeePay recogemos los siguientes datos:
+Al usar TurnPay recogemos los siguientes datos:
 
 - **Datos de cuenta**: correo electrónico, nombre y foto de perfil (si inicias sesión con Google, Apple o email/contraseña).
 - **Datos de grupos**: nombre del grupo, moneda, miembros del grupo, rol (administrador/miembro).
 - **Datos de consumo**: productos registrados, importes, fecha y quién los consumió y quién pagó.
 - **Datos técnicos**: identificadores de dispositivo y datos de uso básicos, generados automáticamente por los servicios que usamos (ver sección 3).
 
-No recogemos datos bancarios ni de tarjetas: CoffeePay **no procesa pagos reales entre usuarios**, solo calcula y muestra quién debe qué a quién. Los pagos entre miembros del grupo (Bizum, efectivo, transferencia, etc.) ocurren fuera de la App y no los gestionamos ni podemos verlos.
+No recogemos datos bancarios ni de tarjetas: TurnPay **no procesa pagos reales entre usuarios**, solo calcula y muestra quién debe qué a quién. Los pagos entre miembros del grupo (Bizum, efectivo, transferencia, etc.) ocurren fuera de la App y no los gestionamos ni podemos verlos.
 
 ## 2. Para qué usamos tus datos
 
@@ -56,7 +56,7 @@ Puedes ejercer estos derechos escribiendo a ikerurkola@gmail.com. También puede
 
 ## 6. Menores de edad
 
-CoffeePay no está dirigida a menores de 14 años. No recogemos intencionadamente datos de menores de esa edad.
+TurnPay no está dirigida a menores de 14 años. No recogemos intencionadamente datos de menores de esa edad.
 
 ## 7. Seguridad
 
@@ -69,4 +69,3 @@ Podemos actualizar esta política. Si hacemos cambios importantes, te avisaremos
 ## 9. Contacto
 
 Para cualquier duda sobre esta política o tus datos, escríbenos a ikerurkola@gmail.com.
-

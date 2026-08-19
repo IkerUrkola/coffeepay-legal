@@ -1,14 +1,14 @@
-# Términos de Uso de CoffeePay
+# Términos de Uso de TurnPay
 
-**Última actualización:** 16/08/2026
+**Última actualización:** 19/08/2026
 
-Al crear una cuenta o usar CoffeePay ("la App"), aceptas estos Términos de Uso. Si no estás de acuerdo, no utilices la App.
+Al crear una cuenta o usar TurnPay ("la App"), aceptas estos Términos de Uso. Si no estás de acuerdo, no utilices la App.
 
-## 1. Qué es CoffeePay
+## 1. Qué es TurnPay
 
-CoffeePay es una herramienta para llevar la cuenta y repartir gastos compartidos de grupo (por ejemplo, rondas de café) entre los miembros de un grupo. La App calcula saldos y quién debe pagar a quién, en base a la información que los propios usuarios introducen.
+TurnPay es una herramienta para llevar la cuenta y repartir gastos compartidos de grupo (por ejemplo, rondas de café) entre los miembros de un grupo. La App calcula saldos y quién debe pagar a quién, en base a la información que los propios usuarios introducen.
 
-**CoffeePay no es una entidad de pago, banco ni pasarela de pago.** No transfiere dinero real entre usuarios ni garantiza que los pagos se realicen. Cualquier pago entre miembros del grupo (Bizum, efectivo, transferencia, etc.) se realiza fuera de la App, por acuerdo entre los propios usuarios.
+**TurnPay no es una entidad de pago, banco ni pasarela de pago.** No transfiere dinero real entre usuarios ni garantiza que los pagos se realicen. Cualquier pago entre miembros del grupo (Bizum, efectivo, transferencia, etc.) se realiza fuera de la App, por acuerdo entre los propios usuarios.
 
 ## 2. Tu cuenta
 
@@ -19,7 +19,7 @@ CoffeePay es una herramienta para llevar la cuenta y repartir gastos compartidos
 
 ## 3. Uso aceptable
 
-Al usar CoffeePay te comprometes a no:
+Al usar TurnPay te comprometes a no:
 
 - Usar la App para fines ilegales o fraudulentos.
 - Introducir datos falsos con intención de perjudicar a otro usuario.
@@ -36,7 +36,7 @@ Hacemos todo lo posible para que los cálculos de saldos y reparto de gastos sea
 
 ## 6. Anuncios y compras dentro de la App
 
-- La versión gratuita de CoffeePay puede mostrar anuncios, gestionados por Google AdMob.
+- La versión gratuita de TurnPay puede mostrar anuncios, gestionados por Google AdMob.
 - Puedes eliminar los anuncios mediante una compra única dentro de la App, gestionada a través de Google Play. El precio se muestra antes de confirmar la compra.
 - Las compras se procesan a través de Google Play y están sujetas a las políticas de reembolso de Google Play, no a las nuestras.
 
@@ -51,7 +51,7 @@ Puedes eliminar tu cuenta en cualquier momento desde Perfil de usuario. Podemos 
 
 ## 9. Limitación de responsabilidad
 
-CoffeePay se ofrece "tal cual". En la medida permitida por la ley, no somos responsables de daños indirectos, pérdidas económicas entre usuarios, o problemas derivados del uso indebido de la App.
+TurnPay se ofrece "tal cual". En la medida permitida por la ley, no somos responsables de daños indirectos, pérdidas económicas entre usuarios, o problemas derivados del uso indebido de la App.
 
 ## 10. Legislación aplicable
 
